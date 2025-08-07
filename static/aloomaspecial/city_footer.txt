@@ -1,0 +1,48 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">Our event is in a public park. Do we need a permit for the dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">In most cases, yes. Placement on public property, including parks and streets, typically requires a permit from the local municipality. As the event organizer, you are responsible for securing this permit before we can schedule delivery.</p>
+                <h4 class="template4 palooma" style="font-size:large;">We're a luxury brand. Frankly, are your dumpsters an eyesore?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We understand that aesthetics are paramount. We pride ourselves on having the best-maintained equipment in the industry. Our roll off containers are regularly cleaned and repainted to ensure they are as clean and discreet as possible when placed at your venue or business..</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can we schedule a delivery for early morning before an event and a pickup for late that same night?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. We specialize in providing time-sensitive trash roll off service for events. We will work closely with you to establish a delivery and pickup schedule that minimizes disruption and meets the precise timeline of your event.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> Can we dispose of large amounts of food waste from a festival?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. Food waste from caterers and food trucks is perfectly acceptable. We recommend bagging it to help control odors, but it can be mixed in with other general event trash.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> Do you carry liability insurance for placement at commercial venues?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Of course. Diamond Dumpster Rentals is a fully licensed and insured professional service provider. We can provide a certificate of insurance upon request to satisfy the requirements of your venue or commercial property management.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
